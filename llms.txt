@@ -1,0 +1,16 @@
+# Exact batch readout from an antiparallel spin program
+
+> With n copies of each unknown qubit basis state and m later data qubits, optimal exact heralded product readout tends to exp(−c²) − √π c erfc(c) when m/(2√n) tends to positive c.
+
+At m near √n the limiting success probability is about 0.353855. Below this scale it tends to one, and above it tends to zero. The program consists of states in the unknown basis. No query to a measurement device or unitary is provided.
+
+## Reading routes
+- [Question and scope](https://github.com/GoGoKo699/Programmable-Basis-Readout/blob/main/README.md)
+- [Definitions, assumptions and statement](https://github.com/GoGoKo699/Programmable-Basis-Readout/blob/main/science/README.md)
+- [A simultaneous Gram bound for every string](https://github.com/GoGoKo699/Programmable-Basis-Readout/blob/main/science/spin-sectors.md)
+- [Worked example](https://github.com/GoGoKo699/Programmable-Basis-Readout/blob/main/learning/tutorial.md)
+- [Thirty milestones and textbook sections](https://github.com/GoGoKo699/Programmable-Basis-Readout/blob/main/learning/README.md)
+- [Comparisons and attribution](https://github.com/GoGoKo699/Programmable-Basis-Readout/blob/main/references/README.md)
+- [Tests, expected output and limitations](https://github.com/GoGoKo699/Programmable-Basis-Readout/blob/main/verification/README.md)
+
+Use the proof for quantitative claims. Keep the model restrictions with the conclusion.
